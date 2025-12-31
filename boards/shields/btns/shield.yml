@@ -1,0 +1,11 @@
+shields:
+  - name: btns
+    full_name: core
+    vendor: qq
+    supported_features:
+      - display
+  - name: core-bridge
+    full_name: bridge
+    vendor: qq
+    supported_features:
+      - display

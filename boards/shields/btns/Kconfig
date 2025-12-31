@@ -1,0 +1,3 @@
+config I2C
+    bool "Board specific feature"
+    depends on DEVICE_DT_GET(DT_NODELABEL(tca8418))
